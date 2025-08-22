@@ -1,0 +1,548 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    
+    
+}
+
+ .custom-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: white;
+    position: fixed;   
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;     
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+}
+
+
+
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #28a745;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #28a745;
+}
+
+.btn {
+    background: #28a745;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+    border: 2px solid white;
+}
+
+.btn:hover {
+    background: #218838;
+}
+
+
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 40px;
+    color: white;
+    text-align: left;
+background-attachment: fixed;
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+        url('https://bootstrapmade.com/content/demo/Mentor/assets/img/hero-bg.jpg') center / cover no-repeat;
+        
+        
+
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.hero-btn {
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+
+
+
+.features {
+    padding: 60px 40px;
+    background: white;
+}
+
+.features .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+}
+
+.features-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.features-text h2 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.features-text .intro {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.feature-list {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.feature-list li {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.feature-list .check {
+    color: #28a745;
+    font-size: 18px;
+}
+
+.btn-green {
+    background: #28a745;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-green:hover {
+    background: #218838;
+}
+
+.features-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.features-image img {
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+.stats-section {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.stat-box {
+    text-align: center;
+}
+
+.stat-box h2 {
+    font-size: 48px;
+    color: #4cd379;
+    margin: 0px;
+}
+
+.stat-box p {
+    font-size: 18px;
+    color: #777;
+    margin-top: 10px;
+}
+
+
+/* cards */
+
+.why-choose {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 50px;
+    background: #fff;
+}
+
+.card {
+    background: white;
+    text-align: center;
+    padding: 30px 20px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.green-card {
+    background: #5bd38b !important;
+    color: white;
+    text-align: left;
+    border: none;
+}
+
+.green-card h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.green-card p {
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.learn-btn {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.learn-btn:hover {
+    background: white;
+    color: green;
+}
+
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    background: #5fd18c;
+    color: white;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin: 0 auto 15px auto;
+}
+
+.card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #777;
+    line-height: 1.5;
+}
+
+
+/* 4cards */
+
+
+
+.icon-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+.cards {
+    background: #fff;
+    border: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.cards:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cards i {
+    font-size: 24px;
+}
+
+.cards h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* course section */
+.section-header span {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.section-header h2 {
+    font-weight: bold;
+}
+
+.course-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+    transition: all 0.3s ease;
+}
+
+.course-card:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.course-card img {
+    width: 100%;
+    height: auto;
+}
+
+.course-info {
+    background: #fff;
+}
+
+.badge.bg-success {
+    background-color: #4CAF50 !important;
+}
+
+.price {
+    font-weight: bold;
+    color: #555;
+}
+
+.course-info h5 {
+    font-weight: bold;
+}
+
+.course-info p {
+    font-size: 14px;
+    color: #666;
+}
+
+.course-info img {
+    width: 40px;
+    height: 40px;
+}
+
+.course-info i {
+    color: #888;
+    font-size: 14px;
+}
+
+
+
+
+.team-card {
+    border: none;
+    height: 100%;
+}
+
+.team-card img {
+    /* height: 350px;
+  object-fit: cover; */
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.team-card .card-body {
+    background-color: #fff;
+    padding: 20px;
+}
+
+.social-icons a {
+    color: gray;
+    margin: 0 5px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #0d6efd;
+}
+
+
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer {
+    background: #f9f9f9;
+    color: #333;
+}
+
+.footer-top {
+    padding: 40px 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+    gap: 20px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer h3,
+.footer h4 {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin-bottom: 8px;
+}
+
+.footer ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.footer ul li a:hover {
+    color: #0d6efd;
+}
+
+.social-links a {
+    display: inline-block;
+    margin-right: 8px;
+    font-size: 16px;
+    color: #555;
+    border: 1px solid #ccc;
+    padding: 8px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #0d6efd;
+    color: #fff;
+    border-color: #0d6efd;
+}
+
+.newsletter form {
+    display: flex;
+    margin-top: 10px;
+}
+
+.newsletter input {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 50px 0 0 50px;
+    /* fully curved left side */
+    outline: none;
+    font-size: 14px;
+}
+
+.newsletter button {
+    background: #4cd964;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 0 50px 50px 0;
+    /* fully curved right side */
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.newsletter button:hover {
+    background: #3cc653;
+}
+
+
+
+
+
+.footer-bottom {
+    background: #f2f2f2;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+.footer-bottom a {
+    color: #0d6efd;
+    text-decoration: none;
+}
